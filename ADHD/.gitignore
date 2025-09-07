@@ -1,0 +1,47 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore data files
+*.npy
+*.npz
+*.mat
+*.csv
+*.xlsx
+*.xls
+
+# Ignore model files
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.pth
+*.pt
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore log files
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+
+venv
+Dataset
+data
+
+.idea
+__pycache__
